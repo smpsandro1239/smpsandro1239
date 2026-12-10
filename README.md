@@ -18,7 +18,7 @@
 ## 🇵🇹 Sobre mim
 
 Sou **Desenvolvedor Full-Stack e Formador Técnico certificado (CCP)**, com vários anos de experiência profissional em contexto industrial e de retalho no Continente / Sonae MC, em paralelo com o desenvolvimento de aplicações e produtos digitais. 
-Estou a frequentar a **Licenciatura em Engenharia Informática na Universidade do Minho**, depois de concluir o CTeSP em Desenvolvimento Web e Multimédia no IPCA.
+Curso de  **Licenciatura em Engenharia Informática na Universidade do Minho**, depois de concluir o CTeSP em Desenvolvimento Web e Multimédia no IPCA.
 
 O meu percurso combina experiência operacional, desenvolvimento de software e formação técnica. 
 Trabalho em projetos que cruzam **engenharia de software, aplicações Full-Stack, inteligência artificial, automação, DevOps e IoT**.
