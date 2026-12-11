@@ -317,3 +317,4 @@ I enjoy working across the full development lifecycle: understanding problems, d
 **Education:** BSc in Computer Engineering — University of Minho (Level 6, currently in progress); Higher Professional Technical Course (TeSP) in Web Development and Multimedia — IPCA (completed, 2024). **Certification:** Certified Vocational Trainer (CCP), CCP Tech (2025).
 
 **GitHub:** [github.com/smpsandro1239](https://github.com/smpsandro1239) · **Portfolio:** [smpsandro1239.github.io/portfolio-dev-senior](https://smpsandro1239.github.io/portfolio-dev-senior/)
+
